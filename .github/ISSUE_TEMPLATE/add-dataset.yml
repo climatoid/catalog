@@ -128,7 +128,7 @@ body:
     id: notes
     attributes:
       label: Practical notes
-      description: Tips from using it — access quirks, known biases, preprocessing gotchas, good alternatives.
+      description: "Tips from using it: access quirks, known biases, preprocessing steps, good alternatives."
 
   - type: checkboxes
     id: agreement

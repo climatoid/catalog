@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Guides are written in your own words and cite their sources. A short outline
-        is enough to start — we can develop it together in this issue.
+        is enough to start; we can develop it together in this issue.
 
   - type: dropdown
     id: kind
