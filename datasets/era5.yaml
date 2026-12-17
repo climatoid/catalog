@@ -1,0 +1,22 @@
+# Example entry. Copy this file to add a new dataset: datasets/<id>.yaml
+id: era5
+name: ERA5 hourly reanalysis
+provider: ECMWF / Copernicus Climate Change Service (C3S)
+type: reanalysis
+domains: [atmospheric-science, hydrology, climate-extremes]
+coverage: global
+resolution:
+  spatial: "0.25° (~31 km)"
+  temporal: hourly
+period: "1940–present"
+formats: [grib, netcdf]
+access: https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels
+license: CC-BY-4.0
+citation: >
+  Hersbach, H. et al. (2020). The ERA5 global reanalysis.
+  Quarterly Journal of the Royal Meteorological Society, 146, 1999–2049.
+doi: 10.1002/qj.3803
+notes: >
+  Download through the CDS API and subset by area and variable first to keep
+  requests small. Data arrive in GRIB by default; request NetCDF if you work
+  with xarray. Latest days are preliminary (ERA5T) until finalised.

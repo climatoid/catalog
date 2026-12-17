@@ -1,0 +1,141 @@
+name: Add a dataset
+description: Suggest a climate, weather, hydrology or remote-sensing dataset for the catalog. No git needed.
+title: "[Dataset] "
+labels: ["dataset", "submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for adding to the catalog. Fill in what you know; a maintainer will
+        turn this into a catalog entry and may ask follow-up questions here.
+
+  - type: input
+    id: name
+    attributes:
+      label: Dataset name
+      placeholder: ERA5 hourly reanalysis
+    validations:
+      required: true
+
+  - type: input
+    id: provider
+    attributes:
+      label: Provider
+      description: The organisation or group that produces the data.
+      placeholder: ECMWF / Copernicus C3S
+    validations:
+      required: true
+
+  - type: input
+    id: access
+    attributes:
+      label: Access link
+      description: The page where people can download or query the data.
+      placeholder: https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Data type
+      options:
+        - Reanalysis
+        - Satellite / remote sensing
+        - In-situ observations
+        - Gridded observations
+        - Model simulations / projections
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: domains
+    attributes:
+      label: Domains
+      multiple: true
+      options:
+        - Atmospheric science
+        - Hydrology
+        - Remote sensing
+        - Climate extremes
+        - Climate modelling
+        - Oceanography
+        - Cryosphere
+        - Land surface
+        - Environmental data science
+    validations:
+      required: true
+
+  - type: input
+    id: coverage
+    attributes:
+      label: Spatial coverage
+      placeholder: Global / Europe / South Asia / Kerala
+    validations:
+      required: true
+
+  - type: input
+    id: spatial_resolution
+    attributes:
+      label: Spatial resolution
+      placeholder: "0.25° (~31 km)"
+
+  - type: input
+    id: temporal_resolution
+    attributes:
+      label: Temporal resolution
+      placeholder: Hourly / daily / monthly
+
+  - type: input
+    id: period
+    attributes:
+      label: Time period
+      placeholder: 1940–present
+
+  - type: dropdown
+    id: formats
+    attributes:
+      label: File formats
+      multiple: true
+      options:
+        - NetCDF
+        - GRIB
+        - Zarr
+        - GeoTIFF / COG
+        - HDF5
+        - CSV
+        - Shapefile / GeoJSON
+        - Other
+
+  - type: input
+    id: license
+    attributes:
+      label: Data licence
+      description: As stated by the provider. Leave blank if unsure.
+      placeholder: CC-BY-4.0
+
+  - type: textarea
+    id: citation
+    attributes:
+      label: How to cite
+      description: The citation or DOI the provider asks users to use.
+      placeholder: Hersbach, H. et al. (2020). The ERA5 global reanalysis. QJRMS, 146, 1999–2049. https://doi.org/10.1002/qj.3803
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Practical notes
+      description: Tips from using it — access quirks, known biases, preprocessing gotchas, good alternatives.
+
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Before you submit
+      options:
+        - label: The dataset is openly accessible (free, possibly with a free registration).
+          required: true
+        - label: I agree that my description is published under CC BY 4.0, like the rest of the catalog.
+          required: true

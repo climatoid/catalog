@@ -1,0 +1,75 @@
+name: Write a guide
+description: Propose a literature summary, model evaluation reference, methods guide or reading list.
+title: "[Guide] "
+labels: ["guide", "submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Guides are written in your own words and cite their sources. A short outline
+        is enough to start — we can develop it together in this issue.
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of guide
+      options:
+        - Literature summary
+        - Model evaluation reference
+        - Methods guide
+        - Reading list
+    validations:
+      required: true
+
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      placeholder: Bias correction methods for daily precipitation
+    validations:
+      required: true
+
+  - type: dropdown
+    id: domains
+    attributes:
+      label: Domains
+      multiple: true
+      options:
+        - Atmospheric science
+        - Hydrology
+        - Remote sensing
+        - Climate extremes
+        - Climate modelling
+        - Environmental data science
+        - Other
+
+  - type: textarea
+    id: content
+    attributes:
+      label: Outline or draft
+      description: Markdown is supported. An outline is fine.
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Key references
+      description: One per line, with DOIs where possible.
+
+  - type: input
+    id: author
+    attributes:
+      label: Credit as
+      description: Optional. Name and affiliation to show on the guide.
+      placeholder: A. Researcher, University of …
+
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Before you submit
+      options:
+        - label: The text is my own work, not copied from papers or other sources.
+          required: true
+        - label: I agree that it is published under CC BY 4.0.
+          required: true

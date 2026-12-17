@@ -1,0 +1,103 @@
+name: Share a workflow
+description: Share a reproducible code template or pipeline for working with climate data.
+title: "[Workflow] "
+labels: ["workflow", "submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Workflows are short, reusable recipes: download, preprocess, analyse or plot.
+        Link to your code or paste it below; a maintainer will help package it.
+
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      placeholder: Compute daily precipitation climatology from ERA5 with xarray
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What it does
+      description: One or two sentences on the input, the steps and the output.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language / platform
+      multiple: true
+      options:
+        - Python
+        - R
+        - Julia
+        - Google Earth Engine (JavaScript)
+        - Google Earth Engine (Python)
+        - Shell / CDO / NCO
+        - MATLAB
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: datasets
+    attributes:
+      label: Datasets used
+      placeholder: ERA5, CHIRPS
+
+  - type: input
+    id: code_link
+    attributes:
+      label: Link to code
+      description: A repository, gist or notebook. Leave blank if you paste the code below.
+      placeholder: https://github.com/you/your-repo
+
+  - type: textarea
+    id: code
+    attributes:
+      label: Code
+      description: Paste the code here if it has no public link.
+      render: text
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Dependencies
+      description: Packages and versions needed to run it.
+      placeholder: |
+        python=3.12
+        xarray=2025.1
+        netcdf4
+
+  - type: dropdown
+    id: code_license
+    attributes:
+      label: Code licence
+      description: The licence your code is shared under.
+      options:
+        - MIT
+        - Apache-2.0
+        - BSD-3-Clause
+        - GPL-3.0
+        - Other (say in the notes)
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Limitations, run time, memory needs, anything a user should know.
+
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Before you submit
+      options:
+        - label: I wrote this code or have the right to share it under the licence above.
+          required: true
+        - label: It runs on openly accessible data.
+          required: true
