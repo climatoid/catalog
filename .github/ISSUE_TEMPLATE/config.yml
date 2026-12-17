@@ -1,8 +1,5 @@
 blank_issues_enabled: true
 contact_links:
   - name: Questions and ideas
-    url: https://github.com/climatoid/climatoid-content/discussions
+    url: https://github.com/climatoid/catalog/discussions
     about: Ask a question or propose a new pillar in Discussions.
-  - name: Problem with the website
-    url: https://github.com/climatoid/climatoid/issues
-    about: Report bugs in the Climatoid website itself.

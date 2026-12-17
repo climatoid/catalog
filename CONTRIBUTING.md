@@ -1,6 +1,6 @@
 # Contributing to Climatoid
 
-This repository is the open catalog behind [Climatoid](https://github.com/climatoid/climatoid):
+This repository is the catalog behind [Climatoid](https://climatoid.com):
 datasets, workflows and guides for climate research, stored as plain files.
 The website reads from here, so anything merged here appears on the site.
 
@@ -12,10 +12,10 @@ You only need a free GitHub account.
 
 | I want to…            | Form                                                                                          |
 | --------------------- | --------------------------------------------------------------------------------------------- |
-| Add a dataset         | [Add a dataset](https://github.com/climatoid/climatoid-content/issues/new?template=add-dataset.yml)       |
-| Share a workflow      | [Share a workflow](https://github.com/climatoid/climatoid-content/issues/new?template=add-workflow.yml)   |
-| Write a guide         | [Write a guide](https://github.com/climatoid/climatoid-content/issues/new?template=add-guide.yml)         |
-| Find data I need      | [Request a dataset](https://github.com/climatoid/climatoid-content/issues/new?template=request-dataset.yml) |
+| Add a dataset         | [Add a dataset](https://github.com/climatoid/catalog/issues/new?template=add-dataset.yml)       |
+| Share a workflow      | [Share a workflow](https://github.com/climatoid/catalog/issues/new?template=add-workflow.yml)   |
+| Write a guide         | [Write a guide](https://github.com/climatoid/catalog/issues/new?template=add-guide.yml)         |
+| Find data I need      | [Request a dataset](https://github.com/climatoid/catalog/issues/new?template=request-dataset.yml) |
 
 A maintainer reviews the submission, may ask questions in the issue, and turns it
 into a catalog entry. You are credited in the commit.
@@ -71,5 +71,5 @@ By contributing, you agree that your contribution is published under
 
 ## Questions
 
-Ask in [Discussions](https://github.com/climatoid/climatoid-content/discussions).
-Please follow our [Code of Conduct](https://github.com/climatoid/climatoid/blob/main/CODE_OF_CONDUCT.md).
+Ask in [Discussions](https://github.com/climatoid/catalog/discussions).
+Please follow our [Code of Conduct](CODE_OF_CONDUCT.md).

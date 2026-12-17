@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use Climatoid in your work, please cite it as below."
+title: "Climatoid: climate science, in one place"
+type: dataset
+authors:
+  - name: "Climatoid contributors"
+repository: "https://github.com/climatoid/catalog"
+url: "https://climatoid.com"
+license: CC-BY-4.0
